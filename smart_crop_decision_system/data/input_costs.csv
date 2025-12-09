@@ -1,0 +1,6 @@
+Crop,CostPerHectare,IrrigationCostPerHa,FertilizerCostPerHa,SeedCostPerHa
+Rice,20000,3000,4000,1500
+Wheat,18000,2500,3500,1200
+Maize,16000,2000,3000,1000
+Cotton,35000,5000,6000,2500
+Sugarcane,12000,2000,2500,800

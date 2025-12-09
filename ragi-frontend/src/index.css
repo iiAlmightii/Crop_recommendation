@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* quick map height */
+.leaflet-container { height: 400px; width: 100%; }
